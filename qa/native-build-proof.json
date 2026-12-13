@@ -1,0 +1,18 @@
+{
+  "upstream_head": "7d61a9125a855883e1a74c23278222d199a79516",
+  "llvm_config": "20.1.8",
+  "libraries": {
+    "build-local/libtvm.dylib": "32b490f2a3abbd50a1cedb082227c269ad80464eaed418989d482424a30ff4f9",
+    "build-local/libtvm_runtime.dylib": "22850bc760133d9afac02182f52b747af73dfc6345469766818ea937d710fed3"
+  },
+  "tracked_source_unchanged": true,
+  "failed_attempts": [
+    "qa/tvm-build-first.log",
+    "qa/native-preflight-first.log"
+  ],
+  "successful_attempts": [
+    "qa/tvm-configure-python.log",
+    "qa/tvm-build-python.log",
+    "qa/native-preflight-cython.log"
+  ]
+}

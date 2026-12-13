@@ -1,0 +1,47 @@
+{
+  "paper": "MOSAIC: More LLMs, Less Cost through Collaborative Reasoning for Compiler Optimizations",
+  "url": "https://arxiv.org/pdf/2602.01935v3",
+  "pages": 25,
+  "physical_LF_lines": 1476,
+  "read_intervals": [
+    [
+      1,
+      220
+    ],
+    [
+      221,
+      440
+    ],
+    [
+      441,
+      660
+    ],
+    [
+      661,
+      870
+    ],
+    [
+      871,
+      1080
+    ],
+    [
+      1081,
+      1280
+    ],
+    [
+      1281,
+      1476
+    ]
+  ],
+  "unread_intervals": [],
+  "full_text_read_complete": true,
+  "scope": "All mainsections1\u20135,refs,AppendicesA\u2013J,prompts,Tables1\u201317,figurecaptions1\u20133. No graph-pixel digitization or rendered-equation check yet.",
+  "experiment": "None selected or run",
+  "rendered_pages_checked": [
+    {
+      "page": 4,
+      "path": "qa/la-uct-page.png",
+      "scope": "Visually checked LA-UCT exploitation/exploration formula and log-parameter size prior against extracted text. No digitization of plots."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+2026-12-13 19:27:39 [INFO] Logging directory: /Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/hadi-esmaeilzadeh/results/fresh/m63-k31-n65-s90221/native/logs
+2026-12-13 19:27:42 [INFO] LocalBuilder: max_workers = 1
+2026-12-13 19:27:43 [INFO] [task_scheduler.cc:159] Initializing Task #0: "main"
+2026-12-13 19:27:43 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |            N/A |          N/A |                   N/A |      0 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 0
+Total latency (us): 0
+
+2026-12-13 19:27:43 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+2026-12-13 19:27:43 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:27:43 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+2026-12-13 19:27:47 [DEBUG] XGB iter   0: tr-p-rmse: 0.196361	tr-a-peak@32: 1.000000	tr-rmse: 0.478519	tr-rmse: 0.478519
+2026-12-13 19:27:47 [DEBUG] XGB iter  25: tr-p-rmse: 0.022681	tr-a-peak@32: 1.000000	tr-rmse: 0.439338	tr-rmse: 0.439338
+2026-12-13 19:27:47 [DEBUG] XGB iter  50: tr-p-rmse: 0.023086	tr-a-peak@32: 1.000000	tr-rmse: 0.437075	tr-rmse: 0.437075
+2026-12-13 19:27:47 [DEBUG] XGB iter  75: tr-p-rmse: 0.023086	tr-a-peak@32: 1.000000	tr-rmse: 0.437075	tr-rmse: 0.437075
+2026-12-13 19:27:47 [DEBUG] XGB stopped. Best iteration: [25] tr-p-rmse:0.02268	tr-a-peak@32:1.00000	tr-rmse:0.43934	tr-rmse:0.43934 
+2026-12-13 19:27:47 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:27:47 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |         6.0897 |      41.6917 |               41.6917 |      3 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 3
+Total latency (us): 41.6917
+
+2026-12-13 19:27:47 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+2026-12-13 19:27:47 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:27:48 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+2026-12-13 19:27:49 [DEBUG] XGB validation: p-rmse: 0.693233	a-peak@32: 0.880936
+2026-12-13 19:27:49 [DEBUG] XGB iter   0: tr-p-rmse: 0.257409	tr-a-peak@32: 0.877873	tr-rmse: 0.239657	tr-rmse: 0.239657
+2026-12-13 19:27:49 [DEBUG] XGB iter  25: tr-p-rmse: 0.021490	tr-a-peak@32: 1.000000	tr-rmse: 0.210274	tr-rmse: 0.210274
+2026-12-13 19:27:49 [DEBUG] XGB iter  50: tr-p-rmse: 0.022524	tr-a-peak@32: 1.000000	tr-rmse: 0.208234	tr-rmse: 0.208234
+2026-12-13 19:27:49 [DEBUG] XGB iter  75: tr-p-rmse: 0.022525	tr-a-peak@32: 1.000000	tr-rmse: 0.208233	tr-rmse: 0.208233
+2026-12-13 19:27:49 [DEBUG] XGB stopped. Best iteration: [25] tr-p-rmse:0.02149	tr-a-peak@32:1.00000	tr-rmse:0.21027	tr-rmse:0.21027 
+2026-12-13 19:27:49 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:27:49 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |         9.6110 |      26.4167 |               26.4167 |      6 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 6
+Total latency (us): 26.4167
+
+2026-12-13 19:27:49 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+2026-12-13 19:27:49 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:27:49 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+2026-12-13 19:27:51 [DEBUG] XGB validation: p-rmse: 0.191309	a-peak@32: 1.000000
+2026-12-13 19:27:51 [DEBUG] XGB iter   0: tr-p-rmse: 0.280686	tr-a-peak@32: 1.000000	tr-rmse: 0.272366	tr-rmse: 0.272366
+2026-12-13 19:27:51 [DEBUG] XGB iter  25: tr-p-rmse: 0.029732	tr-a-peak@32: 1.000000	tr-rmse: 0.311674	tr-rmse: 0.311674
+2026-12-13 19:27:51 [DEBUG] XGB iter  50: tr-p-rmse: 0.029853	tr-a-peak@32: 1.000000	tr-rmse: 0.311421	tr-rmse: 0.311421
+2026-12-13 19:27:51 [DEBUG] XGB stopped. Best iteration: [20] tr-p-rmse:0.02926	tr-a-peak@32:1.00000	tr-rmse:0.31302	tr-rmse:0.31302 
+2026-12-13 19:27:51 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:27:51 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |        11.6933 |      21.7125 |               21.7125 |      9 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 9
+Total latency (us): 21.7125
+
+2026-12-13 19:27:51 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+2026-12-13 19:27:51 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:27:51 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+2026-12-13 19:27:53 [DEBUG] XGB validation: p-rmse: 0.645390	a-peak@32: 1.000000
+2026-12-13 19:27:53 [DEBUG] XGB iter   0: tr-p-rmse: 0.420209	tr-a-peak@32: 0.744103	tr-rmse: 0.225444	tr-rmse: 0.225444
+2026-12-13 19:27:53 [DEBUG] XGB iter  25: tr-p-rmse: 0.038541	tr-a-peak@32: 1.000000	tr-rmse: 0.211281	tr-rmse: 0.211281
+2026-12-13 19:27:53 [DEBUG] XGB iter  50: tr-p-rmse: 0.038895	tr-a-peak@32: 1.000000	tr-rmse: 0.210737	tr-rmse: 0.210737
+2026-12-13 19:27:53 [DEBUG] XGB stopped. Best iteration: [23] tr-p-rmse:0.03822	tr-a-peak@32:1.00000	tr-rmse:0.21185	tr-rmse:0.21185 
+2026-12-13 19:27:53 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:27:53 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |        20.9754 |      12.1042 |               12.1042 |     12 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 12
+Total latency (us): 12.1042
+
+2026-12-13 19:27:53 [INFO] [task_scheduler.cc:260] Task #0 has finished. Remaining task(s): 0
+2026-12-13 19:27:53 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |        20.9754 |      12.1042 |               12.1042 |     12 |    Y 
+-----------------------------------------------------------------------------------------------------
+Total trials: 12
+Total latency (us): 12.1042
+

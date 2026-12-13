@@ -1,0 +1,25 @@
+"""Check immutable science, all source projections and saved numerical evidence."""
+import hashlib,json
+from pathlib import Path
+from check_results import inspect_task,summarize
+ROOT=Path(__file__).resolve().parent
+
+def main():
+ for manifest in ['FREEZE.json','qa/first-scientific-seal.json','qa/scientific-seal.json']:
+  data=json.loads((ROOT/manifest).read_text())
+  for name,value in data.get('files',data).items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==value,(manifest,name)
+ study=json.loads((ROOT/'website/study.json').read_text());cohort=json.loads((ROOT/'cohort.json').read_text())
+ for collection in ['first','fresh']:
+  report=json.loads((ROOT/'results'/collection/'CHECKED.json').read_text());assert report['complete'] and not report['errors']
+  rows=[inspect_task(ROOT/'results'/collection/task['id'],task) for task in cohort]
+  assert rows==report['rows']
+  assert summarize(rows)==report['primary']==study['collections'][collection]['primary']
+  for row,cell in zip(rows,study['collections'][collection]['cells']):
+   assert cell['checked']==row
+   folder=ROOT/'results'/collection/row['task']['id']
+   assert cell['candidates']==json.loads((folder/'candidates.json').read_text())
+   assert cell['measurements']==json.loads((folder/'measurements.json').read_text())
+   for name,value in cell['source_sha256'].items():assert hashlib.sha256((folder/name).read_bytes()).hexdigest()==value
+ print('All24native task correctness/selection/uncertainty and projections checked; scientific seals unchanged')
+
+if __name__=='__main__':main()

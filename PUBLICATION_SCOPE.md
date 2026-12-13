@@ -1,0 +1,1 @@
+Authored protocol, collection/checker scripts and immutable native records. Full upstream source, native libraries, papers, private identity/contact records and browser QA excluded. Native execution logs retain original paths for sealed-byte preservation. No outreach sent.

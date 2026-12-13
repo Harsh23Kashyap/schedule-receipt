@@ -1,0 +1,19 @@
+{
+  "task": {
+    "id": "m63-k31-n65-s90220",
+    "shape": [
+      63,
+      31,
+      65
+    ],
+    "seed": 90220,
+    "index": 6
+  },
+  "native": "record-0",
+  "candidate_count": 4,
+  "search_records": 12,
+  "llm_calls": 0,
+  "elapsed_seconds": 12.713564333999784,
+  "complete": true,
+  "scope": "Native CPU schedule validation extension, not full MOSAIC reproduction."
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "PROTOCOL.md": "bf9d332933adce4fc024a38f489d8d2b3f83abd593ce7c46fb65d6c22e9a13b3",
+    "cohort.json": "6158d5abc3f708ece1fb68d69f157dbb13e248ec58323a390b56af5a09fe30f8",
+    "collect.py": "219445eb99612f5348e6d91cc26833ffd33d2e597e7d5054b3775b4abe969976",
+    "check_results.py": "bba23a8a8b5fdee5e4be02413985ec141b4636718ce08b48ca677ef867bfa916",
+    "test_checker.py": "d405529be6fbfa5ed5b01212843441310f8127675ed9c69b3a8e452d1e23a06f",
+    "run_study.py": "9957c8dce620da42f666b2203c606dbfdde20f2dbee2e9a005f87dd1c3812e3e",
+    "qa/python-environment.txt": "c9bf887d7ce7747e42b0e4137570adc6991d220c07244aa837f3c91f02bcb1e9",
+    "qa/native-build-proof.json": "463900d5f1e9051160e4ab41cd41ec7addd7146966d7cf3d79099a1e63beb848"
+  },
+  "libraries": {
+    "build-local/libtvm.dylib": "32b490f2a3abbd50a1cedb082227c269ad80464eaed418989d482424a30ff4f9",
+    "build-local/libtvm_runtime.dylib": "22850bc760133d9afac02182f52b747af73dfc6345469766818ea937d710fed3"
+  },
+  "source": {
+    "python/tvm/meta_schedule/search_strategy/mcts_search.py": "fe005223b1c8d5c9dd7d175ea3a57a30391e65402cbe2abd1b620742fc46532c",
+    "python/tvm/meta_schedule/search_strategy/llm_guidance.py": "6fdcf4c669a16de7db3a4611e7ab8da9eb8341cb58edbc46f668a2ed2fe18d70"
+  },
+  "upstream_head": "7d61a9125a855883e1a74c23278222d199a79516",
+  "before_collection": true,
+  "note": "All study outcomes uncollected; separate 7x5x9 feasibility records excluded. Both first/fresh fixed; no threshold tuning."
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "m16-k16-n16-s90220",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.363855833999878
+  },
+  {
+    "id": "m16-k16-n16-s90221",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 11.928882666999925
+  },
+  {
+    "id": "m31-k17-n29-s90220",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 13.483291292000104
+  },
+  {
+    "id": "m31-k17-n29-s90221",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.200621915999363
+  },
+  {
+    "id": "m32-k64-n32-s90220",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 13.021222958999715
+  },
+  {
+    "id": "m32-k64-n32-s90221",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.0723041250003
+  },
+  {
+    "id": "m63-k31-n65-s90220",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 13.224289916999624
+  },
+  {
+    "id": "m63-k31-n65-s90221",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 14.551267333001306
+  },
+  {
+    "id": "m64-k64-n64-s90220",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.307338749998962
+  },
+  {
+    "id": "m64-k64-n64-s90221",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.572163166001701
+  },
+  {
+    "id": "m96-k48-n80-s90220",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.659635750000234
+  },
+  {
+    "id": "m96-k48-n80-s90221",
+    "exit_code": 0,
+    "timeout": false,
+    "elapsed_seconds": 12.664738707999277
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "url": "https://github.com/he-actlab/MOSAIC",
+  "method": "gh api repos/he-actlab/MOSAIC",
+  "status": 404,
+  "state": "sparse_author_artifact_acquired_not_executed",
+  "limitation": "Paper says code available; inaccessible lookup is not absent-code proof. Older COLT pointer awaits primary verification.",
+  "earlier_primary_pointer": "EARLIER_ARTIFACT_POINTER.json: v1PDFline59 linksCOLT",
+  "redirected_repository": "https://github.com/he-actlab/LiteCoOp",
+  "pinned_head": "7d61a9125a855883e1a74c23278222d199a79516",
+  "scope": "Root README, full2047-lineMCTS and1119-lineLLMguidance read. SelectedCMake1\u2013180anddependencydeclarations reviewed; not fullTVMrepository. No model/API calls or experiment.",
+  "license": {
+    "metadata": "Apache-2.0",
+    "file_sha256": "f58a0b778d1a658149b0486b347b2e4cc60a819e9c02998088971c11f41c9d9f",
+    "full_license_read": true
+  },
+  "version_fidelity": "Accessible authorheadMay2026/LiteCoOp predatesOctober2026MOSAICv3. No exactlatestimplementationclaim.",
+  "read_files": {
+    "README.md": "b8a07477ad8876aa745ffc9eeb83d08ec2b9ec86493ac3367cf97421830c0619",
+    "python/tvm/meta_schedule/search_strategy/mcts_search.py": "fe005223b1c8d5c9dd7d175ea3a57a30391e65402cbe2abd1b620742fc46532c",
+    "python/tvm/meta_schedule/search_strategy/llm_guidance.py": "6fdcf4c669a16de7db3a4611e7ab8da9eb8341cb58edbc46f668a2ed2fe18d70",
+    "LICENSE": "f58a0b778d1a658149b0486b347b2e4cc60a819e9c02998088971c11f41c9d9f",
+    "NOTICE": "967cd2fb97712c43271e2b1c4f636c4d8823898869f0f76f65bf8a3232584f0f",
+    "python/tvm/meta_schedule/search_strategy/__init__.py": "89bbb3f448683072ab5d69c0cb718291b332a3c5d33d34e1442f0ecd699954f2"
+  },
+  "feasibility": {
+    "cmake_configure_exit_code": 0,
+    "first_full_build_exit_code": 2,
+    "first_full_build_limitation": "C++ libraries built; Cython packaging selected systemPython3.14 withoutsetuptools. Original log retained.",
+    "unsupported_ctypes_attempt": "qa/native-preflight-first.log: release explicitly rejectsctypes, no kernelrun.",
+    "corrected_build_exit_code": 0,
+    "corrected_build": "qa/tvm-build-python.log; isolatedPython3.12.12/setuptools84.2.1/Cython3.0.12, upstreamtrackedsourceunchanged",
+    "native_preflight": "qa/native-preflight-proof.json: twoactualLLVMkernels, all63outputs each matchNumPy exactly; no timing/LLM/fullpaperclaim",
+    "upstream_tracked_source_unchanged": true,
+    "model_api_requests": 0,
+    "native_mcts_preflight": "qa/native-mcts-preflight-proof.json: four actual measured native TVM tuning records, noLLM, XGBoostinterface; unused hosted-clientconstructor replacedonlyinpreflight process. No fullpaper/performanceclaim."
+  }
+}

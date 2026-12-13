@@ -1,0 +1,626 @@
+[
+  {
+    "phase": "validation",
+    "round": 0,
+    "position": 0,
+    "candidate": "record-2",
+    "times": [
+      9.2295e-07,
+      9.292e-07,
+      9.1875e-07,
+      9.3125e-07,
+      9.166499999999999e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 0,
+    "position": 1,
+    "candidate": "baseline",
+    "times": [
+      3.6874999999999996e-07,
+      3.625e-07,
+      3.625e-07,
+      3.6459999999999997e-07,
+      3.6665e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 0,
+    "position": 2,
+    "candidate": "record-0",
+    "times": [
+      4.3125000000000005e-07,
+      4.2705e-07,
+      4.2919999999999995e-07,
+      4.3125000000000005e-07,
+      4.3335e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 0,
+    "position": 3,
+    "candidate": "record-1",
+    "times": [
+      4.1664999999999996e-07,
+      4.0835e-07,
+      4.0625000000000003e-07,
+      4.0835e-07,
+      4.104e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 1,
+    "position": 0,
+    "candidate": "baseline",
+    "times": [
+      3.2705e-07,
+      3.271e-07,
+      3.2499999999999996e-07,
+      3.3125e-07,
+      3.2915e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 1,
+    "position": 1,
+    "candidate": "record-0",
+    "times": [
+      3.917e-07,
+      3.8960000000000005e-07,
+      3.9375e-07,
+      3.9375e-07,
+      3.9375e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 1,
+    "position": 2,
+    "candidate": "record-1",
+    "times": [
+      4.2915000000000005e-07,
+      4.2295e-07,
+      4.2915000000000005e-07,
+      4.2084999999999996e-07,
+      4.208e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 1,
+    "position": 3,
+    "candidate": "record-2",
+    "times": [
+      8.271000000000001e-07,
+      8.332999999999999e-07,
+      8.292000000000001e-07,
+      8.541500000000001e-07,
+      9.8125e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 2,
+    "position": 0,
+    "candidate": "record-0",
+    "times": [
+      4.0210000000000003e-07,
+      4.0210000000000003e-07,
+      4.0625000000000003e-07,
+      4.0205e-07,
+      4.0415000000000003e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 2,
+    "position": 1,
+    "candidate": "record-1",
+    "times": [
+      4.2709999999999995e-07,
+      4.25e-07,
+      4.2290000000000006e-07,
+      4.2290000000000006e-07,
+      4.2084999999999996e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 2,
+    "position": 2,
+    "candidate": "record-2",
+    "times": [
+      8.25e-07,
+      8.3335e-07,
+      9.020500000000001e-07,
+      9.416499999999999e-07,
+      8.4585e-07
+    ]
+  },
+  {
+    "phase": "validation",
+    "round": 2,
+    "position": 3,
+    "candidate": "baseline",
+    "times": [
+      3.8125e-07,
+      3.771e-07,
+      3.7499999999999996e-07,
+      3.7499999999999996e-07,
+      3.771e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 0,
+    "position": 0,
+    "candidate": "record-1",
+    "times": [
+      4.666499999999999e-07,
+      4.646e-07,
+      4.6039999999999997e-07,
+      4.583e-07,
+      4.6044999999999997e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 0,
+    "position": 1,
+    "candidate": "record-2",
+    "times": [
+      9.3125e-07,
+      9.374999999999999e-07,
+      9.291499999999999e-07,
+      9.437499999999999e-07,
+      9.353999999999999e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 0,
+    "position": 2,
+    "candidate": "baseline",
+    "times": [
+      3.771e-07,
+      3.7499999999999996e-07,
+      3.771e-07,
+      3.7295e-07,
+      3.729e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 0,
+    "position": 3,
+    "candidate": "record-0",
+    "times": [
+      4.583e-07,
+      4.6039999999999997e-07,
+      4.5835e-07,
+      4.5835e-07,
+      4.6039999999999997e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 1,
+    "position": 0,
+    "candidate": "record-2",
+    "times": [
+      9.3125e-07,
+      9.333499999999999e-07,
+      9.2085e-07,
+      9.292e-07,
+      9.228999999999999e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 1,
+    "position": 1,
+    "candidate": "baseline",
+    "times": [
+      3.7915e-07,
+      3.792e-07,
+      3.7705e-07,
+      3.7499999999999996e-07,
+      3.771e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 1,
+    "position": 2,
+    "candidate": "record-0",
+    "times": [
+      4.167e-07,
+      4.1454999999999996e-07,
+      4.104499999999999e-07,
+      4.104499999999999e-07,
+      4e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 1,
+    "position": 3,
+    "candidate": "record-1",
+    "times": [
+      4.3125000000000005e-07,
+      4.2919999999999995e-07,
+      4.2915000000000005e-07,
+      4.3125000000000005e-07,
+      4.2915000000000005e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 2,
+    "position": 0,
+    "candidate": "baseline",
+    "times": [
+      3.7915e-07,
+      3.792e-07,
+      3.7915e-07,
+      3.7915e-07,
+      3.7915e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 2,
+    "position": 1,
+    "candidate": "record-0",
+    "times": [
+      4.6249999999999997e-07,
+      4.6249999999999997e-07,
+      4.6249999999999997e-07,
+      4.6249999999999997e-07,
+      4.3750000000000005e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 2,
+    "position": 2,
+    "candidate": "record-1",
+    "times": [
+      4.729e-07,
+      4.7080000000000006e-07,
+      4.7295e-07,
+      4.6874999999999996e-07,
+      4.729e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 2,
+    "position": 3,
+    "candidate": "record-2",
+    "times": [
+      9.270499999999999e-07,
+      9.2085e-07,
+      9.291499999999999e-07,
+      9.2295e-07,
+      9.291499999999999e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 3,
+    "position": 0,
+    "candidate": "record-0",
+    "times": [
+      4.521e-07,
+      4.0625000000000003e-07,
+      4.0205e-07,
+      4.042e-07,
+      4.0210000000000003e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 3,
+    "position": 1,
+    "candidate": "record-1",
+    "times": [
+      4.2295e-07,
+      4.25e-07,
+      4.208e-07,
+      4.1875e-07,
+      4.25e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 3,
+    "position": 2,
+    "candidate": "record-2",
+    "times": [
+      9.271e-07,
+      9.228999999999999e-07,
+      9.291499999999999e-07,
+      9.2085e-07,
+      9.271e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 3,
+    "position": 3,
+    "candidate": "baseline",
+    "times": [
+      3.729e-07,
+      3.7499999999999996e-07,
+      3.7085e-07,
+      3.708e-07,
+      3.729e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 4,
+    "position": 0,
+    "candidate": "record-1",
+    "times": [
+      4.8125e-07,
+      4.7915e-07,
+      4.792e-07,
+      4.75e-07,
+      4.75e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 4,
+    "position": 1,
+    "candidate": "record-2",
+    "times": [
+      9.146e-07,
+      8.6455e-07,
+      8.25e-07,
+      8.2915e-07,
+      8.208500000000002e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 4,
+    "position": 2,
+    "candidate": "baseline",
+    "times": [
+      3.7499999999999996e-07,
+      3.7085e-07,
+      3.729e-07,
+      3.708e-07,
+      3.7295e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 4,
+    "position": 3,
+    "candidate": "record-0",
+    "times": [
+      4.5205000000000003e-07,
+      4.4795e-07,
+      4.5624999999999997e-07,
+      4.5415000000000003e-07,
+      4.521e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 5,
+    "position": 0,
+    "candidate": "record-2",
+    "times": [
+      9.228999999999999e-07,
+      9.145500000000001e-07,
+      9.249999999999999e-07,
+      9.0415e-07,
+      8.2705e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 5,
+    "position": 1,
+    "candidate": "baseline",
+    "times": [
+      3.3540000000000005e-07,
+      3.5e-07,
+      3.667e-07,
+      3.729e-07,
+      3.7295e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 5,
+    "position": 2,
+    "candidate": "record-0",
+    "times": [
+      4.4999999999999993e-07,
+      4.5415000000000003e-07,
+      4.479000000000001e-07,
+      4.5415000000000003e-07,
+      4.542e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 5,
+    "position": 3,
+    "candidate": "record-1",
+    "times": [
+      4.7295e-07,
+      4.7080000000000006e-07,
+      4.7085e-07,
+      4.7085e-07,
+      4.6874999999999996e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 6,
+    "position": 0,
+    "candidate": "baseline",
+    "times": [
+      3.7499999999999996e-07,
+      3.7295e-07,
+      3.625e-07,
+      3.3335e-07,
+      3.3125e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 6,
+    "position": 1,
+    "candidate": "record-0",
+    "times": [
+      4.7085e-07,
+      4.5624999999999997e-07,
+      4.4999999999999993e-07,
+      4.479000000000001e-07,
+      4.4585e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 6,
+    "position": 2,
+    "candidate": "record-1",
+    "times": [
+      4.75e-07,
+      4.7295e-07,
+      4.75e-07,
+      4.75e-07,
+      4.75e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 6,
+    "position": 3,
+    "candidate": "record-2",
+    "times": [
+      9.3125e-07,
+      8.687500000000002e-07,
+      8.3335e-07,
+      8.2705e-07,
+      8.312500000000001e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 7,
+    "position": 0,
+    "candidate": "record-0",
+    "times": [
+      4.4795e-07,
+      4.4795e-07,
+      4.4999999999999993e-07,
+      4.4999999999999993e-07,
+      4.4795e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 7,
+    "position": 1,
+    "candidate": "record-1",
+    "times": [
+      4.7085e-07,
+      4.667e-07,
+      4.6874999999999996e-07,
+      4.6874999999999996e-07,
+      4.6874999999999996e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 7,
+    "position": 2,
+    "candidate": "record-2",
+    "times": [
+      8.354e-07,
+      8.292000000000001e-07,
+      8.479e-07,
+      9.1875e-07,
+      9.291499999999999e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 7,
+    "position": 3,
+    "candidate": "baseline",
+    "times": [
+      3.7499999999999996e-07,
+      3.7499999999999996e-07,
+      3.7295e-07,
+      3.7499999999999996e-07,
+      3.7295e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 8,
+    "position": 0,
+    "candidate": "record-1",
+    "times": [
+      4.7085e-07,
+      4.6874999999999996e-07,
+      4.6874999999999996e-07,
+      4.646e-07,
+      4.666499999999999e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 8,
+    "position": 1,
+    "candidate": "record-2",
+    "times": [
+      9.104499999999999e-07,
+      9.271e-07,
+      9.228999999999999e-07,
+      9.228999999999999e-07,
+      9.1875e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 8,
+    "position": 2,
+    "candidate": "baseline",
+    "times": [
+      3.708e-07,
+      3.7085e-07,
+      3.7085e-07,
+      3.6874999999999996e-07,
+      3.6874999999999996e-07
+    ]
+  },
+  {
+    "phase": "heldout",
+    "round": 8,
+    "position": 3,
+    "candidate": "record-0",
+    "times": [
+      4.0210000000000003e-07,
+      4.0210000000000003e-07,
+      4e-07,
+      4.042e-07,
+      4.0625000000000003e-07
+    ]
+  }
+]

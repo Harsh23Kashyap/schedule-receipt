@@ -1,0 +1,218 @@
+2026-12-13 19:24:51 [INFO] Logging directory: /Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/hadi-esmaeilzadeh/results/first/m63-k31-n65-s90221/native/logs
+_initialize_with_tune_context: MCTSSearch: Using target=llvm, found #mutators=4, rand_state=2022695063
+_initialize_with_tune_context: MCTSSearch: Using target=llvm, found #mutators=4, rand_state=2093611168
+2026-12-13 19:24:54 [INFO] LocalBuilder: max_workers = 1
+2026-12-13 19:24:54 [INFO] [task_scheduler.cc:159] Initializing Task #0: "main"
+_initialize_with_tune_context: MCTSSearch: Using target=llvm, found #mutators=4, rand_state=124262708
+MCTSSearch.pre_tuning => max_trials=12, num_per_iter=4, #design_spaces=3
+2026-12-13 19:24:54 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |            N/A |          N/A |                   N/A |      0 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 0
+Total latency (us): 0
+
+2026-12-13 19:24:54 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+[DEBUG] Enter generate_measure_candidates: trial_count=0, max_trials=12
+[DEBUG] Available Mutators & Probs: {meta_schedule.MutateTileSize(0xadf21a2e8): 0.9, meta_schedule.MutateUnroll(0xadf21a308): 0.03, meta_schedule.MutateParallel(0xadf279048): 0.02, meta_schedule.MutateComputeLocation(0xae25b4d28): 0.05}
+[MCTS init_pop] from DB: 0, from random: 3, population_size=3, init_min_unmeasured=3
+generate_measure_candidates: MCTS: Initialized root with 3 child schedules.
+[DEBUG] explore() called with dynamic_pop_size=3, genetic_num_iters=1
+explore(): Starting generation 0 ...
+explore(): [gen=0] Selected leaf node at depth=1 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+Random mutation failed to produce a new schedule.
+explore(): Failed to expand leaf at depth=1 (fail_count=1)
+explore(): [gen=0] Selected leaf node at depth=1 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+Random mutation failed to produce a new schedule.
+explore(): Failed to expand leaf at depth=1 (fail_count=2)
+explore(): Too many expansion failures => break expansions.
+explore(): [gen=0] expansions=0, fail_count=2 so far in this generation
+explore(): All expansions complete => total_expansions=0 across 1 generations.
+explore(): Gathered 3 total nodes (with schedules) from the MCTS tree.
+explore(): Returning a new population of size=3 (some may be measured).
+generate_measure_candidates: MCTS: population size=3 before eps-greedy picking
+[DEBUG] _pick_unmeasured_eps_greedy called with total_needed=4, eps_greedy=0.050
+[DEBUG] Found 3 unmeasured schedules.
+[DEBUG] Computed cost-model predictions for 3 unmeasured schedules.
+[DEBUG] Top schedule after sorting has predicted score=0.6679 if the list is non-empty.
+[DEBUG] Eps-greedy selection: total_needed=3 => n_top=3, n_rand=0
+[DEBUG] _pick_unmeasured_eps_greedy => returning 3 schedules => 3 top + 0 random
+generate_measure_candidates: [DEBUG] Eps-greedy picked 3 schedules for measurement (batch_size=4).
+generate_measure_candidates: [DEBUG] MCTS => returning 3 cands; trial_count=0, batch_size_requested=4, used_init_population=True
+2026-12-13 19:24:54 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:24:55 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+MCTS: notify_runner_results => measured=3, total=3, stale_iter=0, div_stale=0
+2026-12-13 19:24:56 [DEBUG] XGB iter   0: tr-p-rmse: 0.196691	tr-a-peak@32: 0.994231	tr-rmse: 0.482663	tr-rmse: 0.482663
+2026-12-13 19:24:56 [DEBUG] XGB iter  25: tr-p-rmse: 0.020148	tr-a-peak@32: 0.994231	tr-rmse: 0.441948	tr-rmse: 0.441948
+2026-12-13 19:24:56 [DEBUG] XGB iter  50: tr-p-rmse: 0.020571	tr-a-peak@32: 0.994231	tr-rmse: 0.439690	tr-rmse: 0.439690
+2026-12-13 19:24:56 [DEBUG] XGB iter  75: tr-p-rmse: 0.020571	tr-a-peak@32: 0.994231	tr-rmse: 0.439689	tr-rmse: 0.439689
+2026-12-13 19:24:56 [DEBUG] XGB stopped. Best iteration: [25] tr-p-rmse:0.02015	tr-a-peak@32:0.99423	tr-rmse:0.44195	tr-rmse:0.44195 
+2026-12-13 19:24:56 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:24:56 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |         5.9285 |      42.8250 |               42.8250 |      3 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 3
+Total latency (us): 42.825
+
+2026-12-13 19:24:56 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+[DEBUG] Enter generate_measure_candidates: trial_count=3, max_trials=12
+[DEBUG] explore() called with dynamic_pop_size=3, genetic_num_iters=1
+explore(): Starting generation 0 ...
+explore(): [gen=0] Selected leaf node at depth=1 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=1 => new node at depth=2; now leaf has 1 children total
+explore(): Simulation done for new node at depth=2 => value=0.1205
+explore(): Backprop done => node visits=1, total_value=0.1205
+explore(): [gen=0] Selected leaf node at depth=1 with 1 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=1 => new node at depth=2; now leaf has 2 children total
+explore(): Simulation done for new node at depth=2 => value=0.5290
+explore(): Backprop done => node visits=1, total_value=0.5290
+explore(): [gen=0] Selected leaf node at depth=1 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=1 => new node at depth=2; now leaf has 1 children total
+explore(): Simulation done for new node at depth=2 => value=0.2414
+explore(): Backprop done => node visits=1, total_value=0.2414
+explore(): [gen=0] expansions=3, fail_count=0 so far in this generation
+explore(): All expansions complete => total_expansions=3 across 1 generations.
+explore(): Gathered 6 total nodes (with schedules) from the MCTS tree.
+explore(): Returning a new population of size=6 (some may be measured).
+generate_measure_candidates: MCTS: population size=6 before eps-greedy picking
+[DEBUG] _pick_unmeasured_eps_greedy called with total_needed=4, eps_greedy=0.050
+[DEBUG] Found 3 unmeasured schedules.
+[DEBUG] Computed cost-model predictions for 3 unmeasured schedules.
+[DEBUG] Top schedule after sorting has predicted score=0.8566 if the list is non-empty.
+[DEBUG] Eps-greedy selection: total_needed=3 => n_top=3, n_rand=0
+[DEBUG] _pick_unmeasured_eps_greedy => returning 3 schedules => 3 top + 0 random
+generate_measure_candidates: [DEBUG] Eps-greedy picked 3 schedules for measurement (batch_size=4).
+generate_measure_candidates: [DEBUG] MCTS => returning 3 cands; trial_count=3, batch_size_requested=4, used_init_population=True
+2026-12-13 19:24:56 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:24:57 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+MCTS: notify_runner_results => measured=3, total=6, stale_iter=0, div_stale=0
+2026-12-13 19:24:58 [DEBUG] XGB validation: p-rmse: 0.432755	a-peak@32: 1.000000
+2026-12-13 19:24:58 [DEBUG] XGB iter   0: tr-p-rmse: 0.190909	tr-a-peak@32: 1.000000	tr-rmse: 0.320640	tr-rmse: 0.320640
+2026-12-13 19:24:58 [DEBUG] XGB iter  25: tr-p-rmse: 0.026680	tr-a-peak@32: 1.000000	tr-rmse: 0.352675	tr-rmse: 0.352675
+2026-12-13 19:24:58 [DEBUG] XGB iter  50: tr-p-rmse: 0.026717	tr-a-peak@32: 1.000000	tr-rmse: 0.352574	tr-rmse: 0.352574
+2026-12-13 19:24:58 [DEBUG] XGB stopped. Best iteration: [21] tr-p-rmse:0.02658	tr-a-peak@32:1.00000	tr-rmse:0.35298	tr-rmse:0.35298 
+2026-12-13 19:24:58 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:24:58 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |         8.9110 |      28.4917 |               28.4917 |      6 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 6
+Total latency (us): 28.4917
+
+2026-12-13 19:24:58 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+[DEBUG] Enter generate_measure_candidates: trial_count=6, max_trials=12
+[DEBUG] explore() called with dynamic_pop_size=3, genetic_num_iters=1
+explore(): Starting generation 0 ...
+explore(): [gen=0] Selected leaf node at depth=1 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=1 => new node at depth=2; now leaf has 1 children total
+explore(): Simulation done for new node at depth=2 => value=0.4075
+explore(): Backprop done => node visits=1, total_value=0.4075
+explore(): [gen=0] Selected leaf node at depth=2 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=2 => new node at depth=3; now leaf has 1 children total
+explore(): Simulation done for new node at depth=3 => value=0.1958
+explore(): Backprop done => node visits=1, total_value=0.1958
+explore(): [gen=0] Selected leaf node at depth=1 with 1 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=1 => new node at depth=2; now leaf has 2 children total
+explore(): Simulation done for new node at depth=2 => value=0.8085
+explore(): Backprop done => node visits=1, total_value=0.8085
+explore(): [gen=0] expansions=3, fail_count=0 so far in this generation
+explore(): All expansions complete => total_expansions=3 across 1 generations.
+explore(): Gathered 9 total nodes (with schedules) from the MCTS tree.
+explore(): Returning a new population of size=9 (some may be measured).
+generate_measure_candidates: MCTS: population size=9 before eps-greedy picking
+[DEBUG] _pick_unmeasured_eps_greedy called with total_needed=4, eps_greedy=0.050
+[DEBUG] Found 3 unmeasured schedules.
+[DEBUG] Computed cost-model predictions for 3 unmeasured schedules.
+[DEBUG] Top schedule after sorting has predicted score=0.6390 if the list is non-empty.
+[DEBUG] Eps-greedy selection: total_needed=3 => n_top=3, n_rand=0
+[DEBUG] _pick_unmeasured_eps_greedy => returning 3 schedules => 3 top + 0 random
+generate_measure_candidates: [DEBUG] Eps-greedy picked 3 schedules for measurement (batch_size=4).
+generate_measure_candidates: [DEBUG] MCTS => returning 3 cands; trial_count=6, batch_size_requested=4, used_init_population=True
+2026-12-13 19:24:58 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:24:59 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+MCTS: notify_runner_results => measured=3, total=9, stale_iter=0, div_stale=0
+2026-12-13 19:25:00 [DEBUG] XGB validation: p-rmse: 0.564934	a-peak@32: 0.750508
+2026-12-13 19:25:00 [DEBUG] XGB iter   0: tr-p-rmse: 0.336077	tr-a-peak@32: 0.827587	tr-rmse: 0.234349	tr-rmse: 0.234349
+2026-12-13 19:25:00 [DEBUG] XGB iter  25: tr-p-rmse: 0.032489	tr-a-peak@32: 1.000000	tr-rmse: 0.245823	tr-rmse: 0.245823
+2026-12-13 19:25:00 [DEBUG] XGB iter  50: tr-p-rmse: 0.033034	tr-a-peak@32: 1.000000	tr-rmse: 0.244945	tr-rmse: 0.244945
+2026-12-13 19:25:00 [DEBUG] XGB stopped. Best iteration: [24] tr-p-rmse:0.03229	tr-a-peak@32:1.00000	tr-rmse:0.24620	tr-rmse:0.24620 
+2026-12-13 19:25:00 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:25:00 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |        15.9262 |      15.9417 |               15.9417 |      9 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 9
+Total latency (us): 15.9417
+
+2026-12-13 19:25:00 [INFO] [task_scheduler.cc:180] TaskScheduler picks Task #0: "main"
+[DEBUG] Enter generate_measure_candidates: trial_count=9, max_trials=12
+[DEBUG] explore() called with dynamic_pop_size=3, genetic_num_iters=1
+explore(): Starting generation 0 ...
+explore(): [gen=0] Selected leaf node at depth=2 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=2 => new node at depth=3; now leaf has 1 children total
+explore(): Simulation done for new node at depth=3 => value=0.5178
+explore(): Backprop done => node visits=1, total_value=0.5178
+explore(): [gen=0] Selected leaf node at depth=1 with 1 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=1 => new node at depth=2; now leaf has 2 children total
+explore(): Simulation done for new node at depth=2 => value=0.0246
+explore(): Backprop done => node visits=1, total_value=0.0246
+explore(): [gen=0] Selected leaf node at depth=2 with 0 children
+Not using LLM (disabled / no budget / no bucket / fallback). Using random mutator.
+explore(): Successfully expanded leaf at depth=2 => new node at depth=3; now leaf has 1 children total
+explore(): Simulation done for new node at depth=3 => value=0.7265
+explore(): Backprop done => node visits=1, total_value=0.7265
+explore(): [gen=0] expansions=3, fail_count=0 so far in this generation
+explore(): All expansions complete => total_expansions=3 across 1 generations.
+explore(): Gathered 12 total nodes (with schedules) from the MCTS tree.
+explore(): Returning a new population of size=12 (some may be measured).
+generate_measure_candidates: MCTS: population size=12 before eps-greedy picking
+[DEBUG] _pick_unmeasured_eps_greedy called with total_needed=3, eps_greedy=0.050
+[DEBUG] Found 3 unmeasured schedules.
+[DEBUG] Computed cost-model predictions for 3 unmeasured schedules.
+[DEBUG] Top schedule after sorting has predicted score=0.7727 if the list is non-empty.
+[DEBUG] Eps-greedy selection: total_needed=3 => n_top=3, n_rand=0
+[DEBUG] _pick_unmeasured_eps_greedy => returning 3 schedules => 3 top + 0 random
+generate_measure_candidates: [DEBUG] Eps-greedy picked 3 schedules for measurement (batch_size=3).
+generate_measure_candidates: [DEBUG] MCTS => returning 3 cands; trial_count=9, batch_size_requested=3, used_init_population=True
+2026-12-13 19:25:00 [INFO] [task_scheduler.cc:193] Sending 3 sample(s) to builder
+2026-12-13 19:25:02 [INFO] [task_scheduler.cc:195] Sending 3 sample(s) to runner
+MCTS: notify_runner_results => measured=3, total=12, stale_iter=1, div_stale=0
+2026-12-13 19:25:03 [DEBUG] XGB validation: p-rmse: 0.436501	a-peak@32: 1.000000
+2026-12-13 19:25:03 [DEBUG] XGB iter   0: tr-p-rmse: 0.344814	tr-a-peak@32: 0.770062	tr-rmse: 0.215475	tr-rmse: 0.215475
+2026-12-13 19:25:03 [DEBUG] XGB iter  25: tr-p-rmse: 0.034953	tr-a-peak@32: 1.000000	tr-rmse: 0.235058	tr-rmse: 0.235058
+2026-12-13 19:25:03 [DEBUG] XGB iter  50: tr-p-rmse: 0.035201	tr-a-peak@32: 1.000000	tr-rmse: 0.234583	tr-rmse: 0.234583
+2026-12-13 19:25:03 [DEBUG] XGB stopped. Best iteration: [23] tr-p-rmse:0.03471	tr-a-peak@32:1.00000	tr-rmse:0.23559	tr-rmse:0.23559 
+2026-12-13 19:25:03 [INFO] [task_scheduler.cc:237] [Updated] Task #0: "main"
+2026-12-13 19:25:03 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |        15.9262 |      15.9417 |               15.9417 |     12 |      
+-----------------------------------------------------------------------------------------------------
+Total trials: 12
+Total latency (us): 15.9417
+
+2026-12-13 19:25:03 [INFO] [task_scheduler.cc:260] Task #0 has finished. Remaining task(s): 0
+2026-12-13 19:25:03 [INFO] [task_scheduler.cc:320] 
+ ID | Name |   FLOP | Weight | Speed (GFLOPS) | Latency (us) | Weighted Latency (us) | Trials | Done 
+-----------------------------------------------------------------------------------------------------
+  0 | main | 253890 |      1 |        15.9262 |      15.9417 |               15.9417 |     12 |    Y 
+-----------------------------------------------------------------------------------------------------
+Total trials: 12
+Total latency (us): 15.9417
+
+MCTSSearch: Tuning finished in post_tuning().

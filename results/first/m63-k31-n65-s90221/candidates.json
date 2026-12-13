@@ -1,0 +1,110 @@
+[
+  {
+    "id": "record-0",
+    "record_index": 0,
+    "search_rank": 0,
+    "correctness": [
+      {
+        "input": 0,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00030336048642729316,
+        "passed": true
+      },
+      {
+        "input": 1,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.0007293897048731517,
+        "passed": true
+      },
+      {
+        "input": 2,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00014495481520424567,
+        "passed": true
+      }
+    ],
+    "error": null,
+    "valid": true
+  },
+  {
+    "id": "record-1",
+    "record_index": 1,
+    "search_rank": 1,
+    "correctness": [
+      {
+        "input": 0,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00030336048642729316,
+        "passed": true
+      },
+      {
+        "input": 1,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.0007293897048731517,
+        "passed": true
+      },
+      {
+        "input": 2,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00014495481520424567,
+        "passed": true
+      }
+    ],
+    "error": null,
+    "valid": true
+  },
+  {
+    "id": "record-2",
+    "record_index": 2,
+    "search_rank": 2,
+    "correctness": [
+      {
+        "input": 0,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00030336048642729316,
+        "passed": true
+      },
+      {
+        "input": 1,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.0007293897048731517,
+        "passed": true
+      },
+      {
+        "input": 2,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00014495481520424567,
+        "passed": true
+      }
+    ],
+    "error": null,
+    "valid": true
+  },
+  {
+    "id": "baseline",
+    "record_index": null,
+    "search_rank": 3,
+    "correctness": [
+      {
+        "input": 0,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00030336048642729316,
+        "passed": true
+      },
+      {
+        "input": 1,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.0007293897048731517,
+        "passed": true
+      },
+      {
+        "input": 2,
+        "max_absolute_error": 3.814697265625e-06,
+        "max_relative_error": 0.00014495481520424567,
+        "passed": true
+      }
+    ],
+    "error": null,
+    "valid": true
+  }
+]

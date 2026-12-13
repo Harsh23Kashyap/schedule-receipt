@@ -1,0 +1,173 @@
+2026-12-13 19:23:40 [INFO] [task_scheduler.cc:160] Initializing Task #0: "main"
+2026-12-13 19:23:40 [INFO] [task_scheduler.cc:35] 
+# from tvm.script import ir as I
+# from tvm.script import tir as T
+
+@I.ir_module
+class Module:
+    @T.prim_func
+    def main(A: T.Buffer((16, 16), "float32"), B: T.Buffer((16, 16), "float32"), C: T.Buffer((16, 16), "float32")):
+        T.func_attr({"tir.noalias": T.bool(True)})
+        # with T.block("root"):
+        for i, j, k in T.grid(16, 16, 16):
+            with T.block("C"):
+                v_i, v_j, v_k = T.axis.remap("SSR", [i, j, k])
+                T.reads(A[v_i, v_k], B[v_k, v_j])
+                T.writes(C[v_i, v_j])
+                with T.init():
+                    C[v_i, v_j] = T.float32(0.0)
+                C[v_i, v_j] = C[v_i, v_j] + A[v_i, v_k] * B[v_k, v_j]
+2026-12-13 19:23:40 [INFO] [multi_level_tiling_with_intrin.cc:52] The workload cannot be tensorized.
+2026-12-13 19:23:40 [INFO] [multi_level_tiling_with_intrin.cc:52] The workload cannot be tensorized.
+2026-12-13 19:23:40 [INFO] [task_scheduler.cc:164] Total 3 design space(s) generated
+2026-12-13 19:23:40 [INFO] [task_scheduler.cc:170] Design space #0:
+# from tvm.script import ir as I
+# from tvm.script import tir as T
+
+@I.ir_module
+class Module:
+    @T.prim_func
+    def main(A: T.Buffer((16, 16), "float32"), B: T.Buffer((16, 16), "float32"), C: T.Buffer((16, 16), "float32")):
+        T.func_attr({"tir.noalias": T.bool(True)})
+        with T.block("root"):
+            T.reads()
+            T.writes()
+            T.block_attr({"meta_schedule.parallel": 8, "meta_schedule.unroll_explicit": 0, "meta_schedule.vectorize": 32})
+            C_global = T.alloc_buffer((16, 16))
+            for i_0, j_0, i_1, j_1 in T.grid(1, 8, 4, 2):
+                for k_0, i_2, j_2, k_1, i_3, j_3 in T.grid(16, 2, 1, 1, 2, 1):
+                    with T.block("C"):
+                        v_i = T.axis.spatial(16, i_0 * 16 + i_1 * 4 + i_2 * 2 + i_3)
+                        v_j = T.axis.spatial(16, j_0 * 2 + j_1 + j_2 + j_3)
+                        v_k = T.axis.reduce(16, k_0 + k_1)
+                        T.reads(A[v_i, v_k], B[v_k, v_j])
+                        T.writes(C_global[v_i, v_j])
+                        T.block_attr({"meta_schedule.tiling_structure": "SSRSRS"})
+                        with T.init():
+                            C_global[v_i, v_j] = T.float32(0.0)
+                        C_global[v_i, v_j] = C_global[v_i, v_j] + A[v_i, v_k] * B[v_k, v_j]
+                for ax0, ax1 in T.grid(4, 1):
+                    with T.block("C_global"):
+                        v0 = T.axis.spatial(16, i_1 * 4 + ax0)
+                        v1 = T.axis.spatial(16, j_0 * 2 + j_1 + ax1)
+                        T.reads(C_global[v0, v1])
+                        T.writes(C[v0, v1])
+                        C[v0, v1] = C_global[v0, v1]
+b0 = sch.get_block(name="C", func_name="main")
+b1 = sch.get_block(name="root", func_name="main")
+sch.annotate(block_or_loop=b0, ann_key="meta_schedule.tiling_structure", ann_val="SSRSRS")
+l2, l3, l4 = sch.get_loops(block=b0)
+v5, v6, v7, v8 = sch.sample_perfect_tile(loop=l2, n=4, max_innermost_factor=32, decision=[1, 4, 2, 2])
+l9, l10, l11, l12 = sch.split(loop=l2, factors=[v5, v6, v7, v8], preserve_unit_iters=True, disable_predication=False)
+v13, v14, v15, v16 = sch.sample_perfect_tile(loop=l3, n=4, max_innermost_factor=32, decision=[8, 2, 1, 1])
+l17, l18, l19, l20 = sch.split(loop=l3, factors=[v13, v14, v15, v16], preserve_unit_iters=True, disable_predication=False)
+v21, v22 = sch.sample_perfect_tile(loop=l4, n=2, max_innermost_factor=32, decision=[16, 1])
+l23, l24 = sch.split(loop=l4, factors=[v21, v22], preserve_unit_iters=True, disable_predication=False)
+sch.reorder(l9, l17, l10, l18, l23, l11, l19, l24, l12, l20)
+b25 = sch.cache_write(block=b0, write_buffer_index=0, storage_scope="global")
+sch.reverse_compute_at(block=b25, loop=l18, preserve_unit_loops=True, index=-1)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.parallel", ann_val=8)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.vectorize", ann_val=32)
+v26 = sch.sample_categorical(candidates=[0, 8, 32, 256], probs=[0.25, 0.25, 0.25, 0.25], decision=0)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.unroll_explicit", ann_val=v26)
+2026-12-13 19:23:40 [INFO] [task_scheduler.cc:170] Design space #1:
+# from tvm.script import ir as I
+# from tvm.script import tir as T
+
+@I.ir_module
+class Module:
+    @T.prim_func
+    def main(A: T.Buffer((16, 16), "float32"), B: T.Buffer((16, 16), "float32"), C: T.Buffer((16, 16), "float32")):
+        T.func_attr({"tir.noalias": T.bool(True)})
+        with T.block("root"):
+            T.reads()
+            T.writes()
+            T.block_attr({"meta_schedule.parallel": 8, "meta_schedule.unroll_explicit": 0, "meta_schedule.vectorize": 32})
+            C_global = T.alloc_buffer((16, 16))
+            for i_0, j_0 in T.grid(1, 8):
+                for i_1, j_1, k_0, i_2, j_2, k_1, i_3, j_3 in T.grid(4, 2, 16, 2, 1, 1, 2, 1):
+                    with T.block("C"):
+                        v_i = T.axis.spatial(16, i_0 * 16 + i_1 * 4 + i_2 * 2 + i_3)
+                        v_j = T.axis.spatial(16, j_0 * 2 + j_1 + j_2 + j_3)
+                        v_k = T.axis.reduce(16, k_0 + k_1)
+                        T.reads(A[v_i, v_k], B[v_k, v_j])
+                        T.writes(C_global[v_i, v_j])
+                        T.block_attr({"meta_schedule.tiling_structure": "SSRSRS"})
+                        with T.init():
+                            C_global[v_i, v_j] = T.float32(0.0)
+                        C_global[v_i, v_j] = C_global[v_i, v_j] + A[v_i, v_k] * B[v_k, v_j]
+                for ax0, ax1 in T.grid(16, 2):
+                    with T.block("C_global"):
+                        v0 = T.axis.spatial(16, ax0)
+                        v1 = T.axis.spatial(16, j_0 * 2 + ax1)
+                        T.reads(C_global[v0, v1])
+                        T.writes(C[v0, v1])
+                        C[v0, v1] = C_global[v0, v1]
+b0 = sch.get_block(name="C", func_name="main")
+b1 = sch.get_block(name="root", func_name="main")
+sch.annotate(block_or_loop=b0, ann_key="meta_schedule.tiling_structure", ann_val="SSRSRS")
+l2, l3, l4 = sch.get_loops(block=b0)
+v5, v6, v7, v8 = sch.sample_perfect_tile(loop=l2, n=4, max_innermost_factor=32, decision=[1, 4, 2, 2])
+l9, l10, l11, l12 = sch.split(loop=l2, factors=[v5, v6, v7, v8], preserve_unit_iters=True, disable_predication=False)
+v13, v14, v15, v16 = sch.sample_perfect_tile(loop=l3, n=4, max_innermost_factor=32, decision=[8, 2, 1, 1])
+l17, l18, l19, l20 = sch.split(loop=l3, factors=[v13, v14, v15, v16], preserve_unit_iters=True, disable_predication=False)
+v21, v22 = sch.sample_perfect_tile(loop=l4, n=2, max_innermost_factor=32, decision=[16, 1])
+l23, l24 = sch.split(loop=l4, factors=[v21, v22], preserve_unit_iters=True, disable_predication=False)
+sch.reorder(l9, l17, l10, l18, l23, l11, l19, l24, l12, l20)
+b25 = sch.cache_write(block=b0, write_buffer_index=0, storage_scope="global")
+sch.reverse_compute_at(block=b25, loop=l17, preserve_unit_loops=True, index=-1)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.parallel", ann_val=8)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.vectorize", ann_val=32)
+v26 = sch.sample_categorical(candidates=[0, 8, 32, 256], probs=[0.25, 0.25, 0.25, 0.25], decision=0)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.unroll_explicit", ann_val=v26)
+2026-12-13 19:23:40 [INFO] [task_scheduler.cc:170] Design space #2:
+# from tvm.script import ir as I
+# from tvm.script import tir as T
+
+@I.ir_module
+class Module:
+    @T.prim_func
+    def main(A: T.Buffer((16, 16), "float32"), B: T.Buffer((16, 16), "float32"), C: T.Buffer((16, 16), "float32")):
+        T.func_attr({"tir.noalias": T.bool(True)})
+        with T.block("root"):
+            T.reads()
+            T.writes()
+            T.block_attr({"meta_schedule.parallel": 8, "meta_schedule.unroll_explicit": 0, "meta_schedule.vectorize": 32})
+            for i_0, j_0, i_1, j_1, k_0, i_2, j_2, k_1, i_3, j_3 in T.grid(1, 8, 4, 2, 16, 2, 1, 1, 2, 1):
+                with T.block("C"):
+                    v_i = T.axis.spatial(16, i_0 * 16 + i_1 * 4 + i_2 * 2 + i_3)
+                    v_j = T.axis.spatial(16, j_0 * 2 + j_1 + j_2 + j_3)
+                    v_k = T.axis.reduce(16, k_0 + k_1)
+                    T.reads(A[v_i, v_k], B[v_k, v_j])
+                    T.writes(C[v_i, v_j])
+                    T.block_attr({"meta_schedule.tiling_structure": "SSRSRS"})
+                    with T.init():
+                        C[v_i, v_j] = T.float32(0.0)
+                    C[v_i, v_j] = C[v_i, v_j] + A[v_i, v_k] * B[v_k, v_j]
+b0 = sch.get_block(name="C", func_name="main")
+b1 = sch.get_block(name="root", func_name="main")
+sch.annotate(block_or_loop=b0, ann_key="meta_schedule.tiling_structure", ann_val="SSRSRS")
+l2, l3, l4 = sch.get_loops(block=b0)
+v5, v6, v7, v8 = sch.sample_perfect_tile(loop=l2, n=4, max_innermost_factor=32, decision=[1, 4, 2, 2])
+l9, l10, l11, l12 = sch.split(loop=l2, factors=[v5, v6, v7, v8], preserve_unit_iters=True, disable_predication=False)
+v13, v14, v15, v16 = sch.sample_perfect_tile(loop=l3, n=4, max_innermost_factor=32, decision=[8, 2, 1, 1])
+l17, l18, l19, l20 = sch.split(loop=l3, factors=[v13, v14, v15, v16], preserve_unit_iters=True, disable_predication=False)
+v21, v22 = sch.sample_perfect_tile(loop=l4, n=2, max_innermost_factor=32, decision=[16, 1])
+l23, l24 = sch.split(loop=l4, factors=[v21, v22], preserve_unit_iters=True, disable_predication=False)
+sch.reorder(l9, l17, l10, l18, l23, l11, l19, l24, l12, l20)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.parallel", ann_val=8)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.vectorize", ann_val=32)
+v25 = sch.sample_categorical(candidates=[0, 8, 32, 256], probs=[0.25, 0.25, 0.25, 0.25], decision=0)
+sch.annotate(block_or_loop=b1, ann_key="meta_schedule.unroll_explicit", ann_val=v25)
+2026-12-13 19:23:42 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #1: GFLOPs: 24.2726. Time: 0.3375 us. Best GFLOPs: 24.2726
+2026-12-13 19:23:42 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #2: GFLOPs: 5.9578. Time: 1.3750 us. Best GFLOPs: 24.2726
+2026-12-13 19:23:42 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #3: GFLOPs: 3.2551. Time: 2.5167 us. Best GFLOPs: 24.2726
+2026-12-13 19:23:44 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #4: GFLOPs: 50.4123. Time: 0.1625 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:44 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #5: GFLOPs: 8.0574. Time: 1.0167 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:44 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #6: GFLOPs: 6.3420. Time: 1.2917 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:46 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #7: GFLOPs: 18.9061. Time: 0.4333 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:46 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #8: GFLOPs: 4.1218. Time: 1.9875 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:46 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #9: GFLOPs: 11.2993. Time: 0.7250 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:47 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #10: GFLOPs: 6.5317. Time: 1.2542 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:47 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #11: GFLOPs: 7.0221. Time: 1.1666 us. Best GFLOPs: 50.4123
+2026-12-13 19:23:47 [INFO] [task_scheduler.cc:131] [Task #0: main] Trial #12: GFLOPs: 3.0816. Time: 2.6584 us. Best GFLOPs: 50.4123

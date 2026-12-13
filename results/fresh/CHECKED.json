@@ -1,0 +1,621 @@
+{
+  "collection": "fresh",
+  "complete": true,
+  "errors": [],
+  "rows": [
+    {
+      "task": {
+        "id": "m16-k16-n16-s90220",
+        "shape": [
+          16,
+          16,
+          16
+        ],
+        "seed": 90220,
+        "index": 0
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "baseline",
+        "gate": "baseline",
+        "challenger": "baseline",
+        "validation_mean": {
+          "record-0": 1.5875000000000002e-07,
+          "record-1": 1.6403e-07,
+          "record-2": 2.2027666666666667e-07,
+          "baseline": 1.0194e-07
+        },
+        "validation_median": {
+          "record-0": 1.6045e-07,
+          "record-1": 1.646e-07,
+          "record-2": 2.271e-07,
+          "baseline": 1.0419999999999999e-07
+        },
+        "challenger_round_wins": 3,
+        "switched": true
+      },
+      "heldout_seconds": {
+        "record-0": 1.6249999999999998e-07,
+        "record-1": 1.646e-07,
+        "record-2": 2.271e-07,
+        "baseline": 1.0625e-07
+      },
+      "gate_native_ratio": 0.653846153846154,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 1.529411764705882,
+        "mean": 1.0,
+        "gate": 1.0
+      },
+      "hindsight_oracle": "baseline",
+      "oracle_native_ratio": 0.653846153846154,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m16-k16-n16-s90221",
+        "shape": [
+          16,
+          16,
+          16
+        ],
+        "seed": 90221,
+        "index": 1
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "baseline",
+        "gate": "baseline",
+        "challenger": "baseline",
+        "validation_mean": {
+          "record-0": 3.675e-07,
+          "record-1": 4.625033333333333e-07,
+          "record-2": 5.012466666666666e-07,
+          "baseline": 1.0999333333333333e-07
+        },
+        "validation_median": {
+          "record-0": 3.6874999999999996e-07,
+          "record-1": 4.666499999999999e-07,
+          "record-2": 5.000000000000001e-07,
+          "baseline": 1.0835000000000001e-07
+        },
+        "challenger_round_wins": 3,
+        "switched": true
+      },
+      "heldout_seconds": {
+        "record-0": 3.6874999999999996e-07,
+        "record-1": 4.6874999999999996e-07,
+        "record-2": 5.021e-07,
+        "baseline": 1.0835000000000001e-07
+      },
+      "gate_native_ratio": 0.2938305084745763,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 3.403322565759113,
+        "mean": 1.0,
+        "gate": 1.0
+      },
+      "hindsight_oracle": "baseline",
+      "oracle_native_ratio": 0.2938305084745763,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m31-k17-n29-s90220",
+        "shape": [
+          31,
+          17,
+          29
+        ],
+        "seed": 90220,
+        "index": 2
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "baseline",
+        "gate": "baseline",
+        "challenger": "baseline",
+        "validation_mean": {
+          "record-0": 4.375e-07,
+          "record-1": 4.6222666666666666e-07,
+          "record-2": 9.507e-07,
+          "baseline": 3.6014e-07
+        },
+        "validation_median": {
+          "record-0": 4.4165e-07,
+          "record-1": 4.667e-07,
+          "record-2": 9.374999999999999e-07,
+          "baseline": 3.6665e-07
+        },
+        "challenger_round_wins": 3,
+        "switched": true
+      },
+      "heldout_seconds": {
+        "record-0": 4.4585e-07,
+        "record-1": 4.666499999999999e-07,
+        "record-2": 9.3545e-07,
+        "baseline": 3.6874999999999996e-07
+      },
+      "gate_native_ratio": 0.8270718851631714,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 1.2090847457627119,
+        "mean": 1.0,
+        "gate": 1.0
+      },
+      "hindsight_oracle": "baseline",
+      "oracle_native_ratio": 0.8270718851631714,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m31-k17-n29-s90221",
+        "shape": [
+          31,
+          17,
+          29
+        ],
+        "seed": 90221,
+        "index": 3
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "baseline",
+        "gate": "baseline",
+        "challenger": "baseline",
+        "validation_mean": {
+          "record-0": 1.0884733333333333e-06,
+          "record-1": 3.215416666666667e-06,
+          "record-2": 1.2038866666666667e-06,
+          "baseline": 3.8944666666666666e-07
+        },
+        "validation_median": {
+          "record-0": 1.0770999999999998e-06,
+          "record-1": 3.3146000000000004e-06,
+          "record-2": 1.1875e-06,
+          "baseline": 3.875e-07
+        },
+        "challenger_round_wins": 3,
+        "switched": true
+      },
+      "heldout_seconds": {
+        "record-0": 1.0729e-06,
+        "record-1": 3.45625e-06,
+        "record-2": 1.2333000000000001e-06,
+        "baseline": 3.9375e-07
+      },
+      "gate_native_ratio": 0.3669959921707522,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 2.7248253968253966,
+        "mean": 1.0,
+        "gate": 1.0
+      },
+      "hindsight_oracle": "baseline",
+      "oracle_native_ratio": 0.3669959921707522,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m32-k64-n32-s90220",
+        "shape": [
+          32,
+          64,
+          32
+        ],
+        "seed": 90220,
+        "index": 4
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-1",
+        "gate": "record-1",
+        "challenger": "record-1",
+        "validation_mean": {
+          "record-0": 5.08181e-06,
+          "record-1": 2.5176333333333337e-06,
+          "record-2": 2.5444466666666664e-06,
+          "baseline": 2.2203336666666666e-05
+        },
+        "validation_median": {
+          "record-0": 5.07085e-06,
+          "record-1": 2.5416999999999997e-06,
+          "record-2": 2.5458000000000003e-06,
+          "baseline": 2.2268750000000003e-05
+        },
+        "challenger_round_wins": 3,
+        "switched": true
+      },
+      "heldout_seconds": {
+        "record-0": 5.05625e-06,
+        "record-1": 2.5416500000000005e-06,
+        "record-2": 2.5416999999999997e-06,
+        "baseline": 2.2162499999999997e-05
+      },
+      "gate_native_ratio": 0.5026749072929544,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 0.22814438804286524,
+        "mean": 0.11468245910885509,
+        "gate": 0.11468245910885509
+      },
+      "hindsight_oracle": "record-1",
+      "oracle_native_ratio": 0.5026749072929544,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m32-k64-n32-s90221",
+        "shape": [
+          32,
+          64,
+          32
+        ],
+        "seed": 90221,
+        "index": 5
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-1",
+        "gate": "record-0",
+        "challenger": "record-1",
+        "validation_mean": {
+          "record-0": 3.48806e-06,
+          "record-1": 3.4047266666666663e-06,
+          "record-2": 3.6011133333333334e-06,
+          "baseline": 2.1125273333333332e-05
+        },
+        "validation_median": {
+          "record-0": 3.6083e-06,
+          "record-1": 3.5520999999999994e-06,
+          "record-2": 3.5666499999999996e-06,
+          "baseline": 2.110205e-05
+        },
+        "challenger_round_wins": 3,
+        "switched": false
+      },
+      "heldout_seconds": {
+        "record-0": 3.6041499999999996e-06,
+        "record-1": 3.5604e-06,
+        "record-2": 3.83335e-06,
+        "baseline": 2.193125e-05
+      },
+      "gate_native_ratio": 1.0,
+      "gate_mean_ratio": 1.0122879451746993,
+      "baseline_ratios": {
+        "native": 0.16433855799373037,
+        "mean": 0.16234368766030208,
+        "gate": 0.16433855799373037
+      },
+      "hindsight_oracle": "record-1",
+      "oracle_native_ratio": 0.9878612155431933,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m63-k31-n65-s90220",
+        "shape": [
+          63,
+          31,
+          65
+        ],
+        "seed": 90220,
+        "index": 6
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-1",
+        "gate": "record-1",
+        "challenger": "record-1",
+        "validation_mean": {
+          "record-0": 3.77236e-06,
+          "record-1": 3.39764e-06,
+          "record-2": 4.881666666666667e-06,
+          "baseline": 5.2862466666666666e-06
+        },
+        "validation_median": {
+          "record-0": 3.8375e-06,
+          "record-1": 3.4625000000000003e-06,
+          "record-2": 4.99375e-06,
+          "baseline": 5.4e-06
+        },
+        "challenger_round_wins": 3,
+        "switched": true
+      },
+      "heldout_seconds": {
+        "record-0": 3.84375e-06,
+        "record-1": 3.5125000000000007e-06,
+        "record-2": 5e-06,
+        "baseline": 5.4104e-06
+      },
+      "gate_native_ratio": 0.9138211382113822,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 0.7104373059293214,
+        "mean": 0.6492126275321605,
+        "gate": 0.6492126275321605
+      },
+      "hindsight_oracle": "record-1",
+      "oracle_native_ratio": 0.9138211382113822,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m63-k31-n65-s90221",
+        "shape": [
+          63,
+          31,
+          65
+        ],
+        "seed": 90221,
+        "index": 7
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-0",
+        "gate": "record-0",
+        "challenger": "record-0",
+        "validation_mean": {
+          "record-0": 3.58653e-06,
+          "record-1": 5.831666666666666e-06,
+          "record-2": 9.050146666666667e-06,
+          "baseline": 5.203616666666666e-06
+        },
+        "validation_median": {
+          "record-0": 3.6145499999999996e-06,
+          "record-1": 5.91455e-06,
+          "record-2": 9.106250000000001e-06,
+          "baseline": 5.4104e-06
+        },
+        "challenger_round_wins": 0,
+        "switched": false
+      },
+      "heldout_seconds": {
+        "record-0": 3.6458499999999996e-06,
+        "record-1": 5.9625e-06,
+        "record-2": 9.175e-06,
+        "baseline": 5.4375e-06
+      },
+      "gate_native_ratio": 1.0,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 0.6705011494252873,
+        "mean": 0.6705011494252873,
+        "gate": 0.6705011494252873
+      },
+      "hindsight_oracle": "record-0",
+      "oracle_native_ratio": 1.0,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m64-k64-n64-s90220",
+        "shape": [
+          64,
+          64,
+          64
+        ],
+        "seed": 90220,
+        "index": 8
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-0",
+        "gate": "record-0",
+        "challenger": "record-0",
+        "validation_mean": {
+          "record-0": 4.92472e-06,
+          "record-1": 9.888606666666666e-06,
+          "record-2": 1.671722e-05,
+          "baseline": 9.202249333333333e-05
+        },
+        "validation_median": {
+          "record-0": 4.91875e-06,
+          "record-1": 9.927099999999999e-06,
+          "record-2": 1.643125e-05,
+          "baseline": 9.174164999999999e-05
+        },
+        "challenger_round_wins": 0,
+        "switched": false
+      },
+      "heldout_seconds": {
+        "record-0": 4.9208e-06,
+        "record-1": 9.8979e-06,
+        "record-2": 1.71604e-05,
+        "baseline": 8.980205e-05
+      },
+      "gate_native_ratio": 1.0,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 0.054796076481550264,
+        "mean": 0.054796076481550264,
+        "gate": 0.054796076481550264
+      },
+      "hindsight_oracle": "record-0",
+      "oracle_native_ratio": 1.0,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m64-k64-n64-s90221",
+        "shape": [
+          64,
+          64,
+          64
+        ],
+        "seed": 90221,
+        "index": 9
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-0",
+        "gate": "record-0",
+        "challenger": "record-0",
+        "validation_mean": {
+          "record-0": 6.265416666666666e-06,
+          "record-1": 9.697776666666668e-06,
+          "record-2": 1.3140423333333333e-05,
+          "baseline": 8.874612e-05
+        },
+        "validation_median": {
+          "record-0": 6.364599999999999e-06,
+          "record-1": 1.00604e-05,
+          "record-2": 1.3360449999999998e-05,
+          "baseline": 8.934164999999999e-05
+        },
+        "challenger_round_wins": 0,
+        "switched": false
+      },
+      "heldout_seconds": {
+        "record-0": 6.352099999999999e-06,
+        "record-1": 1.00604e-05,
+        "record-2": 1.33854e-05,
+        "baseline": 8.96229e-05
+      },
+      "gate_native_ratio": 1.0,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 0.0708758587369969,
+        "mean": 0.0708758587369969,
+        "gate": 0.0708758587369969
+      },
+      "hindsight_oracle": "record-0",
+      "oracle_native_ratio": 1.0,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m96-k48-n80-s90220",
+        "shape": [
+          96,
+          48,
+          80
+        ],
+        "seed": 90220,
+        "index": 10
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-1",
+        "gate": "record-0",
+        "challenger": "record-1",
+        "validation_mean": {
+          "record-0": 2.5833893333333334e-05,
+          "record-1": 2.542042e-05,
+          "record-2": 2.787111e-05,
+          "baseline": 4.809791666666667e-05
+        },
+        "validation_median": {
+          "record-0": 2.578125e-05,
+          "record-1": 2.5414599999999996e-05,
+          "record-2": 2.8289599999999998e-05,
+          "baseline": 4.8125000000000004e-05
+        },
+        "challenger_round_wins": 3,
+        "switched": false
+      },
+      "heldout_seconds": {
+        "record-0": 2.59375e-05,
+        "record-1": 2.56146e-05,
+        "record-2": 2.8499999999999998e-05,
+        "baseline": 4.82021e-05
+      },
+      "gate_native_ratio": 1.0,
+      "gate_mean_ratio": 1.0126060918382485,
+      "baseline_ratios": {
+        "native": 0.5380989624933354,
+        "mean": 0.5314000842286954,
+        "gate": 0.5380989624933354
+      },
+      "hindsight_oracle": "record-1",
+      "oracle_native_ratio": 0.987550843373494,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    },
+    {
+      "task": {
+        "id": "m96-k48-n80-s90221",
+        "shape": [
+          96,
+          48,
+          80
+        ],
+        "seed": 90221,
+        "index": 11
+      },
+      "selection": {
+        "native": "record-0",
+        "mean": "record-0",
+        "gate": "record-0",
+        "challenger": "record-0",
+        "validation_mean": {
+          "record-0": 1.7517503333333334e-05,
+          "record-1": 2.1139176666666666e-05,
+          "record-2": 2.6444306666666666e-05,
+          "baseline": 4.754639e-05
+        },
+        "validation_median": {
+          "record-0": 1.78229e-05,
+          "record-1": 2.13875e-05,
+          "record-2": 2.61958e-05,
+          "baseline": 4.791455e-05
+        },
+        "challenger_round_wins": 0,
+        "switched": false
+      },
+      "heldout_seconds": {
+        "record-0": 1.793545e-05,
+        "record-1": 2.1477099999999998e-05,
+        "record-2": 2.7633350000000002e-05,
+        "baseline": 4.90354e-05
+      },
+      "gate_native_ratio": 1.0,
+      "gate_mean_ratio": 1.0,
+      "baseline_ratios": {
+        "native": 0.3657653450364431,
+        "mean": 0.3657653450364431,
+        "gate": 0.3657653450364431
+      },
+      "hindsight_oracle": "record-0",
+      "oracle_native_ratio": 1.0,
+      "measurement_repeat_values": 240,
+      "distinct_search_candidates": 3,
+      "valid_candidates": 4
+    }
+  ],
+  "primary": {
+    "tasks": 12,
+    "shapes": 6,
+    "gate_native_geometric_ratio": 0.7395946946372692,
+    "shape_bootstrap_95": [
+      0.5660447462670558,
+      0.9372289618699358
+    ],
+    "gate_mean_geometric_ratio": 1.0020638232384202,
+    "switches": 6,
+    "gate_regressions_over_5pct": 0,
+    "gate_improvements_over_5pct": 6,
+    "scope": "Descriptive six-shape, two-seed CPU study; not model routing, GPU or general performance gain."
+  }
+}
